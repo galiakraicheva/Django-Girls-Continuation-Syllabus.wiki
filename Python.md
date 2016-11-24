@@ -12,13 +12,17 @@ Python installation: [Django Girls Tutorial] (https://tutorial.djangogirls.org/e
 
 Printing text to the screen (Python 2): [Learn Python the Hard Way] (https://learnpythonthehardway.org/book/ex1.html)
 
+Indentation: [Python for you and me] (http://pymbook.readthedocs.io/en/py3/thebeginning.html#whitespaces-and-indentation)
+
 Comments (Python 2): [Learn Python the Hard Way] (https://learnpythonthehardway.org/book/ex2.html)
 
 Numbers and Math (Python 2): [Learn Python the Hard Way] (https://learnpythonthehardway.org/book/ex3.html)
+
+Numerical Types: [Tutorial Point, Python] (https://www.tutorialspoint.com/python/python_numbers.htm): up until the Mathematical Functions section 
 
 Variables and Strings (Python 2): [Learn Python the Hard Way] (https://learnpythonthehardway.org/book/ex4.html), again [Learn Python the Hard Way] (https://learnpythonthehardway.org/book/ex5.html) and again [Learn Python the Hard Way] (https://learnpythonthehardway.org/book/ex7.html)
 
 Escape characters (Python 2): [Learn Python the Hard Way] (https://learnpythonthehardway.org/book/ex9.html) & [Learn Python the Hard Way] (https://learnpythonthehardway.org/book/ex10.html) 
 
-
+Reading input from the Keyboard: [Python for You and Me] (http://pymbook.readthedocs.io/en/py3/variablesanddatatypes.html#reading-input-from-the-keyboard)
 
