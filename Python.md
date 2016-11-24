@@ -16,7 +16,9 @@ Comments (Python 2): [Learn Python the Hard Way] (https://learnpythonthehardway.
 
 Numbers and Math (Python 2): [Learn Python the Hard Way] (https://learnpythonthehardway.org/book/ex3.html)
 
-Variables (Python 2): [Learn Python the Hard Way] (https://learnpythonthehardway.org/book/ex4.html) & again [Learn Python the Hard Way] (https://learnpythonthehardway.org/book/ex5.html)  
+Variables and Strings (Python 2): [Learn Python the Hard Way] (https://learnpythonthehardway.org/book/ex4.html), again [Learn Python the Hard Way] (https://learnpythonthehardway.org/book/ex5.html) and again [Learn Python the Hard Way] (https://learnpythonthehardway.org/book/ex7.html)
+
+Escape characters (Python 2): [Learn Python the Hard Way] (https://learnpythonthehardway.org/book/ex9.html) & [Learn Python the Hard Way] (https://learnpythonthehardway.org/book/ex10.html) 
 
 
 
