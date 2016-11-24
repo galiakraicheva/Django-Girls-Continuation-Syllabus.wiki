@@ -2,6 +2,6 @@ So here we go with the serious but fun stuff. The command line is means through 
 
 To learn the command line at a very good beginners level all you need is: 
 
-[Learn the Command Line Crash Course by Zed Shaw: an invaluable reading](https://learnrubythehardway.org/book/appendixa.html): invaluable reading
+[Learn the Command Line Crash Course by Zed Shaw](https://learnrubythehardway.org/book/appendixa.html): invaluable reading
 
-[If you want to have further practice and you are on a Mac or Linux](https://www.codecademy.com/learn/learn-the-command-line): however, you won't need extra practice
+If you want to have further practice and you are on a Mac or Linux, [Codecademy](https://www.codecademy.com/learn/learn-the-command-line) has a course: however, you won't need extra practice
