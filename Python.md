@@ -3,10 +3,18 @@ Text
 ##Useful Resources: 
 
 **Note:** Some of the resources are on Python 2 and some are on Python 3. Here is what to have in mind: 
+
 1. You run a command in the command line in python 3 by using python3 name_of_the_file.py. 
+
 2. You should put parenthesis on the print method, meaning print("string"). In Python 2 you can just use print "string"
+
 3. When you ask for keyboard input, in Python 3 you use input, whereas in Python 2 you use raw_input. 
-**If you have a problem with some exercise, check whether you use the correct syntax for the version you are using. 
+
+**If you have a problem with some exercise, check whether you use the correct syntax for the version you are using.
+
+
+***
+ 
 
 Python installation: [Django Girls Tutorial] (https://tutorial.djangogirls.org/en/python_installation/)
 
