@@ -46,4 +46,24 @@ Functions: [Python Guide on swaroopch.com] (https://python.swaroopch.com/functio
 
 Functions returning something: [Learn Python the Hard Way] (https://learnpythonthehardway.org/book/ex21.html)
 
-**Time for review!!! <3 Hurray**
+**Time for review!!! <3 Hurray**: go back to every single exercise you did and do it again. It is going to take you about a week to review. If yo finish faster, here are some additional resources: 
+
+[Codecademy] (https://www.codecademy.com/learn/python): Python Syntax and String Sections
+
+[Learn Python the Hard Way](https://learnpythonthehardway.org/book/): every exercise, including those that we missed until ex26 and take the quiz. If yo get something wrong, it's fine. Programming has lot to do with finding your mistakes because even the most experienced programmers make mistakes and spend lots of time to find them. 
+
+Basic Syntax: [Tutorials Point] (https://www.tutorialspoint.com/python/python_basic_syntax.htm)
+
+Table of arithmetic operators: [Tutorials Point] (https://www.tutorialspoint.com/python/python_basic_operators.htm): just the first one 
+
+Comments, Python interpreter, Indentation: [Python for You and Me] (http://pymbook.readthedocs.io/en/py3/thebeginning.html#): here they also speak about modules at the end, but you have enough knowledge to understand it
+
+Learn more about Strings and what you can do with them: [Python for You and Me] (http://pymbook.readthedocs.io/en/py3/strings.html): until the Palindrome checking section
+
+If you are interested about some history and characteristics of Python: [Python Tutorial Point] (https://www.tutorialspoint.com/python/python_overview.htm): until Python Features
+
+***
+So now we can continue with more Python: 
+
+
+
