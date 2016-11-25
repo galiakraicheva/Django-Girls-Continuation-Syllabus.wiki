@@ -43,3 +43,5 @@ Responsive Websites: [w3 school] (http://www.w3schools.com/html/html_responsive.
 ***
 
 A good place for reference if you forget a tag: [w3school] (http://www.w3schools.com/html/html_intro.asp)
+
+If you really want to go into details, here is an interactive tool: [Solo Learn](https://www.sololearn.com/Course/HTML/): however, you don't need so many details to be a well-behaved beginner ;) 
