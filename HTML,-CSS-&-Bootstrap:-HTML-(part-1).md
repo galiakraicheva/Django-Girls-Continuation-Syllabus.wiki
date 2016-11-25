@@ -2,4 +2,10 @@ As we said, HTML is the language that the browser reads to display the webpage a
 
 **Another important note:** Programmers don't know everything by heart. Only some basic commands that they use often. Instead, they know that they can do this or that and they read on the Internet the exact syntax. You should do the same every time you forget about a tag or a command. 
 
-Here is a useful list of resources, which will teach you everything you need to know about HTML: 
+Here is a useful list of resources, which will teach you everything you need to know about HTML!
+
+##Useful Resources: 
+
+
+
+
