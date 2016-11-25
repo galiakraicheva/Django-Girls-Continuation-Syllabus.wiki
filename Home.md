@@ -14,7 +14,7 @@
   1. [Django] (https://github.com/galiakraicheva/Django-Girls-Continuation-Syllabus/wiki/Django) / Rails
   2. Git
 
-4) Javascript Horrors (time estimation: 3-4 months): 
+4. Javascript Horrors (time estimation: 3-4 months): 
 
 
 
